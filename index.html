@@ -19,30 +19,21 @@
       --sombra:0 10px 30px rgba(0,0,0,.10);
     }
 
-    *{
-      box-sizing:border-box;
-    }
-
-    html{
-      scroll-behavior:smooth;
-    }
-
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
     body{
       margin:0;
       font-family:Arial, Helvetica, sans-serif;
       color:var(--texto);
       background:var(--gris-fondo);
     }
-
-    a{
-      color:inherit;
-    }
+    a{ color:inherit; }
 
     .hero{
       background:
         linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.86) 42%, rgba(255,255,255,.12) 100%),
         url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80") center center / cover no-repeat;
-      min-height:78vh;
+      min-height:76vh;
       display:flex;
       align-items:flex-end;
       border-bottom:1px solid var(--gris-linea);
@@ -69,18 +60,18 @@
 
     .hero h1{
       margin:0 0 18px;
-      font-size:4rem;
+      font-size:3.8rem;
       line-height:.98;
       color:var(--azul);
       font-weight:900;
-      max-width:800px;
+      max-width:840px;
     }
 
     .hero-sub{
       margin:0;
-      max-width:760px;
+      max-width:780px;
       color:#4D4D4D;
-      font-size:1.18rem;
+      font-size:1.16rem;
       line-height:1.65;
     }
 
@@ -91,28 +82,11 @@
       box-shadow:var(--sombra);
     }
 
-    .hero-box h2{
-      margin:0 0 12px;
-      font-size:1rem;
-      color:var(--texto);
-    }
+    .hero-box h2{ margin:0 0 12px; font-size:1rem; }
+    .hero-box p{ margin:0 0 8px; font-size:.96rem; line-height:1.6; color:#444; }
+    .hero-box p:last-child{ margin-bottom:0; }
 
-    .hero-box p{
-      margin:0 0 8px;
-      font-size:.96rem;
-      line-height:1.6;
-      color:#444;
-    }
-
-    .hero-box p:last-child{
-      margin-bottom:0;
-    }
-
-    .topbar{
-      background:#fff;
-      border-bottom:1px solid var(--gris-linea);
-    }
-
+    .topbar{ background:#fff; border-bottom:1px solid var(--gris-linea); }
     .topbar-inner{
       width:min(1260px, 94%);
       margin:0 auto;
@@ -123,18 +97,8 @@
       gap:16px;
       flex-wrap:wrap;
     }
-
-    .topbar strong{
-      color:var(--azul-oscuro);
-      font-size:.95rem;
-    }
-
-    .topbar nav{
-      display:flex;
-      gap:10px;
-      flex-wrap:wrap;
-    }
-
+    .topbar strong{ color:var(--azul-oscuro); font-size:.95rem; }
+    .topbar nav{ display:flex; gap:10px; flex-wrap:wrap; }
     .nav-btn{
       text-decoration:none;
       background:#F2F2F2;
@@ -144,43 +108,30 @@
       color:#333;
       border:1px solid #E2E2E2;
     }
-
-    .nav-btn:hover{
-      background:#EAEAEA;
-    }
+    .nav-btn:hover{ background:#EAEAEA; }
 
     .layout{
       width:min(1260px, 94%);
       margin:26px auto 50px;
       display:grid;
-      grid-template-columns: 390px 1fr;
+      grid-template-columns: 420px 1fr;
       gap:24px;
       align-items:start;
     }
 
-    .panel,
-    .visor{
+    .panel, .visor{
       background:#fff;
       border:1px solid var(--gris-linea);
       box-shadow:var(--sombra);
     }
 
-    .panel-header,
-    .visor-header{
+    .panel-header, .visor-header{
       padding:18px 22px;
       border-bottom:1px solid #E7E7E7;
       background:#FAFAFA;
     }
-
-    .panel-header h3,
-    .visor-header h3{
-      margin:0;
-      font-size:1.08rem;
-    }
-
-    .panel-body{
-      padding:22px;
-    }
+    .panel-header h3, .visor-header h3{ margin:0; font-size:1.08rem; }
+    .panel-body{ padding:22px; }
 
     .nota{
       background:var(--azul-suave);
@@ -192,10 +143,46 @@
       margin-bottom:20px;
     }
 
-    .campo{
-      margin-bottom:16px;
+    .tabs{
+      display:flex;
+      gap:8px;
+      margin:0 0 18px;
+      flex-wrap:wrap;
     }
 
+    .tab-btn{
+      border:1px solid #D9EAF3;
+      background:#F6FBFE;
+      color:#1D5975;
+      padding:10px 14px;
+      font-size:.9rem;
+      font-weight:800;
+      cursor:pointer;
+    }
+
+    .tab-btn.active{
+      background:var(--azul);
+      color:#fff;
+      border-color:var(--azul);
+    }
+
+    .tab-panel{ display:none; }
+    .tab-panel.active{ display:block; }
+
+    .bloque-suave{
+      background:#FAFAFA;
+      border:1px solid #E7E7E7;
+      padding:16px;
+      margin-bottom:18px;
+    }
+
+    .bloque-suave h4{
+      margin:0 0 10px;
+      font-size:.96rem;
+      color:#1e1e1e;
+    }
+
+    .campo{ margin-bottom:16px; }
     .campo label{
       display:block;
       margin-bottom:6px;
@@ -203,9 +190,7 @@
       font-weight:800;
       color:#222;
     }
-
-    .campo input,
-    .campo textarea{
+    .campo input, .campo textarea{
       width:100%;
       border:1px solid #CCCCCC;
       background:#fff;
@@ -214,27 +199,14 @@
       font-family:Arial, Helvetica, sans-serif;
       border-radius:0;
     }
-
     .campo textarea{
       min-height:96px;
       resize:vertical;
       line-height:1.55;
     }
+    .ayuda{ font-size:.82rem; line-height:1.45; color:#666; margin-top:5px; }
 
-    .ayuda{
-      font-size:.82rem;
-      line-height:1.45;
-      color:#666;
-      margin-top:5px;
-    }
-
-    .acciones{
-      display:flex;
-      flex-wrap:wrap;
-      gap:10px;
-      margin-top:8px;
-    }
-
+    .acciones{ display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
     button{
       border:none;
       padding:12px 16px;
@@ -243,33 +215,10 @@
       cursor:pointer;
       transition:.2s ease;
     }
-
-    .primario{
-      background:var(--azul);
-      color:#fff;
-    }
-
-    .primario:hover{
-      background:#0098CF;
-    }
-
-    .secundario{
-      background:#ECECEC;
-      color:#333;
-    }
-
-    .secundario:hover{
-      background:#E2E2E2;
-    }
-
-    .danger{
-      background:#D64545;
-      color:#fff;
-    }
-
-    .danger:hover{
-      background:#BE3434;
-    }
+    .primario{ background:var(--azul); color:#fff; }
+    .primario:hover{ background:#0098CF; }
+    .secundario{ background:#ECECEC; color:#333; }
+    .secundario:hover{ background:#E2E2E2; }
 
     .visor-header{
       display:flex;
@@ -279,18 +228,18 @@
       flex-wrap:wrap;
     }
 
+    .visor-toolbar{
+      padding:16px 22px 0;
+      background:#fff;
+    }
+
     .visor-body{
       background:#EAEAEA;
       padding:28px;
       min-height:900px;
     }
 
-    .libro{
-      display:flex;
-      flex-direction:column;
-      gap:28px;
-    }
-
+    .libro{ display:flex; flex-direction:column; gap:28px; }
     .pagina{
       width:210mm;
       min-height:297mm;
@@ -301,12 +250,7 @@
       box-shadow:0 8px 26px rgba(0,0,0,.10);
       overflow:hidden;
     }
-
-    .pagina-inner{
-      min-height:297mm;
-      padding:24mm 22mm 20mm 24mm;
-    }
-
+    .pagina-inner{ min-height:297mm; padding:24mm 22mm 20mm 24mm; }
     .numero{
       position:absolute;
       left:18mm;
@@ -316,7 +260,6 @@
       font-weight:700;
       color:#111;
     }
-
     .marca{
       position:absolute;
       right:18mm;
@@ -335,18 +278,7 @@
         linear-gradient(180deg, rgba(255,255,255,.08) 0%, rgba(255,255,255,.08) 100%),
         url("https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1400&q=80") center center / cover no-repeat;
     }
-
-    .portada .pagina-inner{
-      display:flex;
-      flex-direction:column;
-      justify-content:space-between;
-    }
-
-    .portada .pagina-inner{
-      position:relative;
-      z-index:1;
-    }
-
+    .portada .pagina-inner{ display:flex; flex-direction:column; justify-content:space-between; position:relative; z-index:1; }
     .portada::before{
       content:"";
       position:absolute;
@@ -354,14 +286,7 @@
       background:linear-gradient(180deg, rgba(255,255,255,.20) 0%, rgba(255,255,255,.10) 35%, rgba(0,0,0,.10) 100%);
       z-index:0;
     }
-
-    .portada-top{
-      display:grid;
-      grid-template-columns: 1fr 260px;
-      gap:24px;
-      align-items:start;
-    }
-
+    .portada-top{ display:grid; grid-template-columns:1fr 260px; gap:24px; align-items:start; }
     .portada-kicker{
       font-size:10pt;
       text-transform:uppercase;
@@ -370,20 +295,18 @@
       color:var(--azul-oscuro);
       margin-bottom:14px;
     }
-
     .portada h1{
       margin:0 0 16px;
-      font-size:31pt;
+      font-size:30pt;
       line-height:1.02;
       color:var(--azul);
       font-weight:900;
       max-width:640px;
     }
-
     .portada h2{
       display:inline-block;
       margin:0;
-      max-width:420px;
+      max-width:430px;
       font-family:"Times New Roman", Times, serif;
       font-size:14.5pt;
       line-height:1.6;
@@ -392,11 +315,8 @@
       background:rgba(255,255,255,.72);
       padding:10px 14px;
       border-radius:12px;
-      white-space:normal;
-      text-wrap:pretty;
       box-shadow:0 8px 20px rgba(0,0,0,.08);
     }
-
     .portada-side{
       background:rgba(255,255,255,.96);
       border-top:6px solid var(--azul);
@@ -405,36 +325,23 @@
       line-height:1.6;
       color:#444;
     }
-
     .portada-bottom{
       display:grid;
-      grid-template-columns: 110px minmax(0, 540px);
+      grid-template-columns:110px minmax(0,540px);
       gap:22px;
       align-items:center;
       justify-content:start;
       margin-top:24px;
     }
-
     .portada-bottom .texto{
       background:rgba(255,255,255,.82);
       border-left:6px solid var(--azul);
       border-radius:20px;
       padding:28px 30px;
       box-shadow:0 14px 34px rgba(0,0,0,.14);
-      backdrop-filter:blur(3px);
       max-width:540px;
     }
-
-    .portada-bottom .texto p{
-      margin:0;
-      text-align:left;
-      white-space:normal;
-      font-size:15pt;
-      line-height:1.75;
-      color:#1f1f1f;
-      text-wrap:pretty;
-    }
-
+    .portada-bottom .texto p{ margin:0; text-align:left; font-size:15pt; line-height:1.75; color:#1f1f1f; }
     .barra{
       height:120px;
       width:10px;
@@ -450,13 +357,7 @@
       line-height:1.5;
       color:#222;
     }
-
-    .texto p{
-      margin:0 0 10px;
-      text-align:justify;
-      white-space:pre-wrap;
-    }
-
+    .texto p{ margin:0 0 10px; text-align:justify; white-space:pre-wrap; }
     .texto h2{
       margin:0 0 18px;
       font-family:Arial, Helvetica, sans-serif;
@@ -466,7 +367,6 @@
       font-weight:900;
       max-width:720px;
     }
-
     .texto h3{
       margin:22px 0 8px;
       font-family:Arial, Helvetica, sans-serif;
@@ -475,14 +375,7 @@
       color:var(--azul);
       font-weight:900;
     }
-
-    .layout-editorial{
-      display:grid;
-      grid-template-columns: 130px 1fr;
-      gap:22px;
-      align-items:start;
-    }
-
+    .layout-editorial{ display:grid; grid-template-columns:130px 1fr; gap:22px; align-items:start; }
     .columna-lateral{
       padding-top:62px;
       text-align:right;
@@ -491,207 +384,56 @@
       line-height:1.35;
       font-family:"Times New Roman", Times, serif;
     }
+    .columna-lateral .linea{ height:3px; width:100%; background:#2568D8; margin:8px 0 14px auto; }
+    .meta{ font-size:10.4pt; line-height:1.6; color:#3E3E3E; margin-bottom:14px; }
+    .sumario{ display:grid; grid-template-columns:1fr auto; gap:12px; margin:12px 0; padding:12px 0; border-bottom:1px solid #E2E2E2; font-family:"Times New Roman", Times, serif; font-size:11pt; line-height:1.5; }
+    .sumario:last-child{ border-bottom:none; }
+    .sumario a{ text-decoration:none; }
+    .sumario-titulo{ font-weight:700; }
+    .sumario-pagina{ white-space:nowrap; color:#666; }
+    .cita{ margin:20px 0; border-left:4px solid #2A69D8; padding:10px 0 10px 14px; color:#2858B7; font-family:Arial, Helvetica, sans-serif; font-size:13pt; line-height:1.45; }
+    .cita small{ display:block; margin-top:8px; font-size:10pt; color:#1F4F9E; font-weight:800; }
+    .bloque-datos{ background:#fff; border-top:4px solid var(--azul); padding:14px 16px; margin:16px 0 18px; font-size:10.5pt; line-height:1.6; color:#333; box-shadow:0 4px 12px rgba(0,0,0,.04); }
+    .lista{ padding-left:22px; margin:10px 0 0; }
+    .lista li{ margin-bottom:10px; }
+    .sin-contenido{ font-size:11pt; line-height:1.7; }
+    .pie-ui{ width:min(1260px, 94%); margin:0 auto 36px; text-align:center; color:#666; font-size:.86rem; }
 
-    .columna-lateral .linea{
-      height:3px;
-      width:100%;
-      background:#2568D8;
-      margin:8px 0 14px auto;
-    }
-
-    .meta{
-      font-size:10.4pt;
-      line-height:1.6;
-      color:#3E3E3E;
-      margin-bottom:14px;
-    }
-
-    .sumario{
-      display:grid;
-      grid-template-columns: 1fr auto;
-      gap:12px;
-      margin:12px 0;
-      padding:12px 0;
-      border-bottom:1px solid #E2E2E2;
-      font-family:"Times New Roman", Times, serif;
-      font-size:11pt;
-      line-height:1.5;
-    }
-
-    .sumario:last-child{
-      border-bottom:none;
-    }
-
-    .sumario a{
-      text-decoration:none;
-    }
-
-    .sumario-titulo{
-      font-weight:700;
-    }
-
-    .sumario-pagina{
-      white-space:nowrap;
-      color:#666;
-    }
-
-    .cita{
-      margin:20px 0;
-      border-left:4px solid #2A69D8;
-      padding:10px 0 10px 14px;
-      color:#2858B7;
+    .badge-solapa{
+      display:inline-block;
+      padding:7px 12px;
+      border-radius:999px;
+      background:var(--azul-suave);
+      color:var(--azul-oscuro);
       font-family:Arial, Helvetica, sans-serif;
-      font-size:13pt;
-      line-height:1.45;
-    }
-
-    .cita small{
-      display:block;
-      margin-top:8px;
       font-size:10pt;
-      color:#1F4F9E;
       font-weight:800;
-    }
-
-    .bloque-datos{
-      background:#fff;
-      border-top:4px solid var(--azul);
-      padding:14px 16px;
-      margin:16px 0 18px;
-      font-size:10.5pt;
-      line-height:1.6;
-      color:#333;
-      box-shadow:0 4px 12px rgba(0,0,0,.04);
-    }
-
-    .lista{
-      padding-left:22px;
-      margin:10px 0 0;
-    }
-
-    .lista li{
-      margin-bottom:10px;
-    }
-
-    .sin-contenido{
-      font-size:11pt;
-      line-height:1.7;
-    }
-
-    .pie-ui{
-      width:min(1260px, 94%);
-      margin:0 auto 36px;
-      text-align:center;
-      color:#666;
-      font-size:.86rem;
+      margin-bottom:12px;
     }
 
     @media (max-width: 1100px){
-      .hero-inner,
-      .layout{
-        grid-template-columns:1fr;
-      }
-
-      .hero h1{
-        font-size:2.6rem;
-      }
-
-      .visor-body{
-        overflow:auto;
-      }
-
-      .pagina{
-        width:100%;
-        min-height:auto;
-      }
-
-      .pagina-inner{
-        min-height:auto;
-        padding:28px 22px 58px;
-      }
-
-      .portada-top,
-      .portada-bottom,
-      .layout-editorial{
-        grid-template-columns:1fr;
-      }
-
-      .portada-bottom{
-        gap:14px;
-      }
-
-      .barra{
-        height:8px;
-        width:140px;
-      }
-
-      .portada-bottom .texto{
-        max-width:none;
-        padding:22px 20px;
-      }
-
-      .portada-bottom .texto p{
-        font-size:1.2rem;
-        line-height:1.65;
-      }
-
-      .columna-lateral{
-        padding-top:0;
-        text-align:left;
-      }
-
-      .columna-lateral .linea{
-        margin-left:0;
-      }
-
-      .texto h2{
-        font-size:2rem;
-      }
-
-      .portada h1{
-        font-size:2.2rem;
-      }
+      .hero-inner, .layout{ grid-template-columns:1fr; }
+      .hero h1{ font-size:2.6rem; }
+      .visor-body{ overflow:auto; }
+      .pagina{ width:100%; min-height:auto; }
+      .pagina-inner{ min-height:auto; padding:28px 22px 58px; }
+      .portada-top, .portada-bottom, .layout-editorial{ grid-template-columns:1fr; }
+      .barra{ height:8px; width:140px; }
+      .portada-bottom .texto{ max-width:none; padding:22px 20px; }
+      .portada-bottom .texto p{ font-size:1.2rem; line-height:1.65; }
+      .columna-lateral{ padding-top:0; text-align:left; }
+      .columna-lateral .linea{ margin-left:0; }
+      .texto h2{ font-size:2rem; }
+      .portada h1{ font-size:2.2rem; }
     }
 
     @media print{
-      body{
-        background:#fff;
-      }
-
-      .hero,
-      .topbar,
-      .panel,
-      .pie-ui,
-      .no-print{
-        display:none !important;
-      }
-
-      .layout{
-        display:block;
-        width:100%;
-        margin:0;
-      }
-
-      .visor,
-      .visor-body{
-        background:#fff;
-        border:none;
-        box-shadow:none;
-        padding:0;
-      }
-
-      .libro{
-        gap:0;
-      }
-
-      .pagina{
-        width:210mm;
-        min-height:297mm;
-        margin:0;
-        border:none;
-        box-shadow:none;
-        page-break-after:always;
-      }
+      body{ background:#fff; }
+      .hero, .topbar, .panel, .pie-ui, .no-print, .visor-toolbar{ display:none !important; }
+      .layout{ display:block; width:100%; margin:0; }
+      .visor, .visor-body{ background:#fff; border:none; box-shadow:none; padding:0; }
+      .libro{ gap:0; }
+      .pagina{ width:210mm; min-height:297mm; margin:0; border:none; box-shadow:none; page-break-after:always; }
     }
   </style>
 </head>
@@ -702,7 +444,7 @@
         <div class="hero-kicker">Publicación académica colaborativa</div>
         <h1>Planes de Transformación Digital con Tecnologías Habilitadoras</h1>
         <p class="hero-sub">
-          Compilación académica de los trabajos finales integradores de la asignatura
+          Compilación académica de preentregas y entregas finales de la asignatura
           <strong>Plataformas, economía y transformación digital</strong> del
           <strong>Diploma de Posgrado en Negocios Digitales</strong>.
         </p>
@@ -713,7 +455,7 @@
         <p><strong>Formato:</strong> A4</p>
         <p><strong>Cuerpo del texto:</strong> Times New Roman 11</p>
         <p><strong>Interlineado:</strong> 1,5</p>
-        <p><strong>Extensión:</strong> a definir por la cátedra</p>
+        <p><strong>Estructura:</strong> preentrega + entrega final</p>
         <p><strong>Salida recomendada:</strong> PDF para revisión y compilación editorial</p>
       </aside>
     </div>
@@ -723,8 +465,8 @@
     <div class="topbar-inner">
       <strong>Libro digital · Vista editorial</strong>
       <nav>
-        <a href="#carga" class="nav-btn">Cargar plan</a>
-        <a href="#vista" class="nav-btn">Ver informe</a>
+        <a href="#carga" class="nav-btn">Cargar trabajo</a>
+        <a href="#vista" class="nav-btn">Ver libro</a>
       </nav>
     </div>
   </div>
@@ -732,95 +474,132 @@
   <main class="layout">
     <section class="panel no-print" id="carga">
       <div class="panel-header">
-        <h3>Carga de planes</h3>
+        <h3>Carga de trabajos</h3>
       </div>
 
       <div class="panel-body">
         <div class="nota">
-          Cada plan incorporado se visualizará automáticamente dentro del libro digital.
-          La plantilla está pensada para una lectura tipo informe, con proyección de exportación a PDF.
+          La plantilla organiza cada trabajo en dos instancias distintas. La <strong>preentrega</strong>
+          recorta el caso, el área y el problema. La <strong>entrega final</strong> desarrolla el plan,
+          incorpora la tecnología habilitadora y explicita su valor y sus requerimientos de implementación.
         </div>
 
         <form id="formPlan">
-          <div class="campo">
-            <label for="autor">Nombre y apellido</label>
-            <input type="text" id="autor" required />
+          <div class="bloque-suave">
+            <h4>Datos generales del trabajo</h4>
+
+            <div class="campo">
+              <label for="autor">Nombre y apellido</label>
+              <input type="text" id="autor" required />
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" required />
+            </div>
+
+            <div class="campo">
+              <label for="titulo">Título del trabajo</label>
+              <input type="text" id="titulo" required />
+            </div>
+
+            <div class="campo">
+              <label for="organizacion">Organización</label>
+              <input type="text" id="organizacion" required />
+            </div>
+
+            <div class="campo">
+              <label for="sector">Sector o rubro</label>
+              <input type="text" id="sector" />
+            </div>
+
+            <div class="campo">
+              <label for="palabrasClave">Palabras clave</label>
+              <input type="text" id="palabrasClave" placeholder="Separadas por comas" />
+            </div>
           </div>
 
-          <div class="campo">
-            <label for="correo">Correo electrónico</label>
-            <input type="email" id="correo" required />
+          <div class="tabs" role="tablist" aria-label="Secciones de carga">
+            <button type="button" class="tab-btn active" data-form-tab="pre">Preentrega</button>
+            <button type="button" class="tab-btn" data-form-tab="final">Entrega final</button>
           </div>
 
-          <div class="campo">
-            <label for="titulo">Título del plan</label>
-            <input type="text" id="titulo" required />
+          <div class="tab-panel active" data-form-panel="pre">
+            <div class="campo">
+              <label for="pre_area">Área de intervención seleccionada</label>
+              <textarea id="pre_area" required></textarea>
+            </div>
+
+            <div class="campo">
+              <label for="pre_problema">Problema, necesidad u oportunidad detectada</label>
+              <textarea id="pre_problema" required></textarea>
+            </div>
+
+            <div class="campo">
+              <label for="pre_contexto">Contexto general del caso</label>
+              <textarea id="pre_contexto" required></textarea>
+              <div class="ayuda">Breve caracterización del funcionamiento del área y de la situación organizacional relevante.</div>
+            </div>
+
+            <div class="campo">
+              <label for="pre_mejora">Primera línea posible de mejora</label>
+              <textarea id="pre_mejora" required></textarea>
+            </div>
+
+            <div class="campo">
+              <label for="pre_bibliografia">Bibliografía inicial</label>
+              <textarea id="pre_bibliografia" required></textarea>
+              <div class="ayuda">Podés incluir aquí 2 o 3 referencias de la materia que orienten el desarrollo posterior.</div>
+            </div>
           </div>
 
-          <div class="campo">
-            <label for="organizacion">Organización</label>
-            <input type="text" id="organizacion" required />
-          </div>
+          <div class="tab-panel" data-form-panel="final">
+            <div class="campo">
+              <label for="final_sintesis">Síntesis del caso y del problema</label>
+              <textarea id="final_sintesis" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="sector">Sector o rubro</label>
-            <input type="text" id="sector" />
-          </div>
+            <div class="campo">
+              <label for="final_tecnologia">Tecnología habilitadora seleccionada</label>
+              <textarea id="final_tecnologia" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="area">Área seleccionada</label>
-            <input type="text" id="area" required />
-          </div>
+            <div class="campo">
+              <label for="final_plan">Plan de Transformación Digital</label>
+              <textarea id="final_plan" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="problema">Problema u oportunidad detectada</label>
-            <textarea id="problema" required></textarea>
-          </div>
+            <div class="campo">
+              <label for="final_justificacion">Justificación teórica de la propuesta</label>
+              <textarea id="final_justificacion" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="tecnologia">Tecnología habilitadora propuesta</label>
-            <input type="text" id="tecnologia" required />
-            <div class="ayuda">Por ejemplo: IA, IoT, Industria 4.0, automatización, sensores inteligentes o analítica predictiva.</div>
-          </div>
+            <div class="campo">
+              <label for="final_valor">Potencial de valor</label>
+              <textarea id="final_valor" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="propuesta">Descripción del plan de transformación digital</label>
-            <textarea id="propuesta" required></textarea>
-            <div class="ayuda">Conviene incluir el área de intervención, el funcionamiento general de la propuesta y las acciones previstas.</div>
-          </div>
+            <div class="campo">
+              <label for="final_requerimientos">Requerimientos de inversión y gestión</label>
+              <textarea id="final_requerimientos" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="justificacion">Justificación de la propuesta</label>
-            <textarea id="justificacion" required></textarea>
-          </div>
+            <div class="campo">
+              <label for="final_conclusiones">Conclusiones</label>
+              <textarea id="final_conclusiones" required></textarea>
+            </div>
 
-          <div class="campo">
-            <label for="valor">Potencial de valor</label>
-            <textarea id="valor" required></textarea>
-          </div>
-
-          <div class="campo">
-            <label for="requerimientos">Requerimientos de inversión y gestión</label>
-            <textarea id="requerimientos" required></textarea>
-          </div>
-
-          <div class="campo">
-            <label for="conclusiones">Conclusiones</label>
-            <textarea id="conclusiones" required></textarea>
-          </div>
-
-          <div class="campo">
-            <label for="palabrasClave">Palabras clave</label>
-            <input type="text" id="palabrasClave" placeholder="Separadas por comas" />
+            <div class="campo">
+              <label for="final_bibliografia">Bibliografía final</label>
+              <textarea id="final_bibliografia" required></textarea>
+            </div>
           </div>
 
           <div class="acciones">
-            <button type="submit" class="primario">Agregar plan</button>
+            <button type="submit" class="primario">Agregar trabajo</button>
             <button type="button" id="btnLimpiar" class="secundario">Limpiar</button>
           </div>
         </form>
-
-
       </div>
     </section>
 
@@ -832,6 +611,13 @@
         </div>
       </div>
 
+      <div class="visor-toolbar no-print">
+        <div class="tabs" role="tablist" aria-label="Solapas del libro">
+          <button type="button" class="tab-btn active" data-book-tab="pre">Preentregas</button>
+          <button type="button" class="tab-btn" data-book-tab="final">Entregas finales</button>
+        </div>
+      </div>
+
       <div class="visor-body">
         <div id="libro" class="libro"></div>
       </div>
@@ -839,22 +625,20 @@
   </main>
 
   <div class="pie-ui no-print">
-    Plantilla editorial en formato A4, optimizada para la compilación de trabajos finales y su impresión en PDF.
+    Plantilla editorial en formato A4, optimizada para la compilación de avances y versiones finales en PDF.
   </div>
 
   <script>
-    const STORAGE_KEY = "libro_planes_transformacion_digital_v1";
+    const STORAGE_KEY = "libro_planes_transformacion_digital_tabs_v1";
 
     const form = document.getElementById("formPlan");
     const libro = document.getElementById("libro");
     const btnLimpiar = document.getElementById("btnLimpiar");
+    let vistaActual = "pre";
 
     function obtenerPlanes(){
-      try{
-        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-      }catch(e){
-        return [];
-      }
+      try{ return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+      catch(e){ return []; }
     }
 
     function guardarPlanes(data){
@@ -862,20 +646,18 @@
     }
 
     function escaparHTML(texto = ""){
-      return texto
+      return String(texto)
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
+        .replace(/\"/g, "&quot;")
         .replace(/'/g, "&#039;");
     }
 
     function crearPagina(contenido, numero = "", marca = "Diploma de Posgrado en Negocios Digitales"){
       return `
         <article class="pagina">
-          <div class="pagina-inner">
-            ${contenido}
-          </div>
+          <div class="pagina-inner">${contenido}</div>
           ${numero !== "" ? `<div class="numero">${numero}</div>` : ""}
           <div class="marca">${marca}</div>
         </article>
@@ -883,6 +665,11 @@
     }
 
     function paginaPortada(){
+      const subtitulo = vistaActual === "pre" ? "Preentregas" : "Entregas finales";
+      const texto = vistaActual === "pre"
+        ? "Esta sección reúne los avances iniciales de los trabajos, centrados en la delimitación del caso, el área de intervención y el problema u oportunidad detectada."
+        : "Esta sección reúne las versiones finales de los trabajos, centradas en el desarrollo del Plan de Transformación Digital, la tecnología habilitadora elegida y sus condiciones de implementación.";
+
       return `
         <article class="pagina portada">
           <div class="pagina-inner">
@@ -890,44 +677,32 @@
               <div>
                 <div class="portada-kicker">Libro digital académico</div>
                 <h1>Planes de Transformación Digital con Tecnologías Habilitadoras</h1>
-                <h2>
-                  Compilación de trabajos finales de la asignatura
-                  <em>Plataformas, economía y transformación digital</em>.
-                </h2>
+                <h2>${subtitulo} de la asignatura <em>Plataformas, economía y transformación digital</em>.</h2>
               </div>
-
               <div class="portada-side">
                 <strong>Edición académica</strong><br><br>
-                Este volumen reúne planes de transformación digital elaborados por estudiantes,
-                con foco en la identificación de problemas u oportunidades, la propuesta estratégica,
-                el valor potencial y los requerimientos de implementación.
+                ${texto}
               </div>
             </div>
-
             <div class="portada-bottom">
-              <div>
-                <div class="barra"></div>
-              </div>
+              <div><div class="barra"></div></div>
               <div class="texto">
-                <p>
-                  La publicación fue concebida como un libro digital de circulación académica,
-                  con formato editorial A4 y una estructura homogénea para reunir y presentar
-                  los trabajos finales integradores de la asignatura.
-                </p>
+                <p>La publicación fue concebida como un libro digital de circulación académica, con formato editorial A4 y estructura homogénea para facilitar la lectura, la revisión y la compilación final.</p>
               </div>
             </div>
           </div>
-          <div class="marca">Libro digital académico</div>
+          <div class="marca">${subtitulo}</div>
         </article>
       `;
     }
 
     function paginaIndice(planes){
+      const etiqueta = vistaActual === "pre" ? "preentrega" : "entrega final";
       const items = planes.length
         ? planes.map((plan, i) => `
             <div class="sumario">
               <div class="sumario-titulo">
-                <a href="#plan-${i+1}">${escaparHTML(plan.titulo)}</a><br>
+                <a href="#plan-${vistaActual}-${i+1}">${escaparHTML(plan.titulo)}</a><br>
                 <span style="font-weight:normal; color:#555;">${escaparHTML(plan.autor)}</span>
               </div>
               <div class="sumario-pagina">p. ${i + 4}</div>
@@ -935,7 +710,7 @@
           `).join("")
         : `
           <div class="sumario">
-            <div class="sumario-titulo">Convocatoria abierta a planes</div>
+            <div class="sumario-titulo">No hay trabajos cargados en esta solapa</div>
             <div class="sumario-pagina">p. 4</div>
           </div>
         `;
@@ -943,206 +718,204 @@
       return crearPagina(`
         <div class="texto">
           <h2>Contenido</h2>
-          <p class="meta">
-            La estructura del libro presenta una portada, una introducción y luego los planes
-            de transformación digital cargados por los y las estudiantes.
-          </p>
+          <p class="meta">Esta vista presenta la ${etiqueta} de cada trabajo cargado en el libro digital.</p>
           ${items}
         </div>
       `, 1);
     }
 
     function paginaIntroduccion(){
+      const intro1 = vistaActual === "pre"
+        ? "La preentrega constituye una instancia de recorte y formulación inicial del caso. Permite definir la organización, el área de intervención y el problema sobre el cual se proyectará posteriormente el plan."
+        : "La entrega final constituye la instancia de desarrollo integral del trabajo. Retoma el caso formulado previamente y lo profundiza mediante la elaboración de un Plan de Transformación Digital con Tecnologías Habilitadoras.";
+
+      const intro2 = vistaActual === "pre"
+        ? "Su valor pedagógico reside en hacer visible el punto de partida del análisis y la primera orientación de la propuesta."
+        : "Su valor pedagógico reside en mostrar cómo ese recorte inicial se transforma en una estrategia fundamentada, viable y orientada a generar valor organizacional.";
+
       return crearPagina(`
         <div class="texto layout-editorial">
           <aside class="columna-lateral">
             <div class="linea"></div>
-            El propósito de esta compilación es convertir propuestas académicas en conocimiento comunicable.
+            El propósito de esta compilación es visibilizar el proceso de construcción del trabajo académico.
           </aside>
-
           <div>
             <h2>Introducción</h2>
-            <p>
-              La transformación digital atraviesa hoy múltiples dimensiones de la vida organizacional
-              y redefine modos de producir, gestionar, tomar decisiones y construir ventajas competitivas
-              en el marco de la economía digital.
-            </p>
-            <p>
-              En el marco de esta asignatura, se propone reunir planes de transformación digital
-              aplicados a organizaciones reales o hipotéticas, con el propósito de articular análisis
-              conceptual, lectura estratégica y diseño de propuestas viables.
-            </p>
-            <div class="cita">
-              “Un plan se vuelve conocimiento compartible cuando logra fundamentar un problema, proponer una estrategia y proyectar condiciones de implementación.”
-              <small>Sentido académico de esta publicación</small>
-            </div>
-            <p>
-              Cada trabajo se organiza a partir de un esquema común: presentación de la organización,
-              problema u oportunidad detectada, propuesta de transformación digital, potencial de valor
-              y requerimientos de inversión y gestión.
-            </p>
+            <p>${intro1}</p>
+            <p>${intro2}</p>
+            <div class="cita">“El valor de esta publicación no reside solo en los resultados, sino también en el recorrido de análisis, reformulación y profundización que los hace posibles.”<small>Sentido académico de la compilación</small></div>
           </div>
         </div>
       `, 2);
     }
 
     function paginaMetodologia(){
+      const items = vistaActual === "pre"
+        ? `
+          <li>Presentar la organización y el área de intervención seleccionada.</li>
+          <li>Delimitar el problema, necesidad u oportunidad detectada.</li>
+          <li>Caracterizar brevemente el contexto general del caso.</li>
+          <li>Esbozar una primera línea posible de mejora y una bibliografía inicial.</li>
+        `
+        : `
+          <li>Sintetizar el caso y profundizar el problema abordado.</li>
+          <li>Incorporar una tecnología habilitadora pertinente para la propuesta.</li>
+          <li>Desarrollar el Plan de Transformación Digital.</li>
+          <li>Explicitar justificación, potencial de valor y requerimientos de inversión y gestión.</li>
+        `;
+
       return crearPagina(`
         <div class="texto layout-editorial">
           <aside class="columna-lateral">
             <div class="linea"></div>
             El libro fue diseñado para lectura digital e impresión en A4.
           </aside>
-
           <div>
             <h2>Criterios de elaboración</h2>
-            <div class="bloque-datos">
-              <strong>Parámetros editoriales:</strong><br>
-              Formato A4 · Tipografía Times New Roman 11 · Interlineado 1,5 · Extensión sugerida: a definir por la cátedra.
-            </div>
-            <p>
-              Se espera que cada trabajo presente un Plan de Transformación Digital aplicado a una organización
-              real o hipotética, con especial atención a la relación entre el problema detectado, la tecnología
-              habilitadora propuesta, el potencial de valor y las condiciones de implementación.
-            </p>
-            <ul class="lista">
-              <li>Presentar la organización y el área de intervención seleccionada.</li>
-              <li>Identificar un problema o una oportunidad de mejora.</li>
-              <li>Proponer una estrategia de transformación digital con una tecnología habilitadora.</li>
-              <li>Explicitar el potencial de valor y los requerimientos de inversión y gestión.</li>
-            </ul>
+            <div class="bloque-datos"><strong>Parámetros editoriales:</strong><br>Formato A4 · Tipografía Times New Roman 11 · Interlineado 1,5 · Sección visible: ${vistaActual === "pre" ? "Preentregas" : "Entregas finales"}.</div>
+            <ul class="lista">${items}</ul>
           </div>
         </div>
       `, 3);
     }
 
-    function paginaConvocatoria(){
-      return crearPagina(`
-        <div class="texto layout-editorial">
-          <aside class="columna-lateral">
-            <div class="linea"></div>
-            Los planes aparecerán automáticamente cuando se carguen desde el formulario.
-          </aside>
-
-          <div>
-            <h2>Convocatoria abierta</h2>
-            <p class="sin-contenido">
-              Este libro digital está preparado para incorporar planes de transformación digital elaborados por estudiantes.
-              Una vez cargados, se integrarán a la compilación con un formato editorial homogéneo.
-            </p>
-            <div class="bloque-datos">
-              <strong>Sugerencia de escritura:</strong><br>
-              redactar en un estilo claro, académico y fundamentado, priorizando la coherencia entre
-              la organización seleccionada, el problema identificado, la propuesta y su viabilidad.
+    function paginaTrabajo(plan, i){
+      if(vistaActual === "pre"){
+        return crearPagina(`
+          <div class="texto layout-editorial" id="plan-pre-${i+1}">
+            <aside class="columna-lateral">
+              <div class="linea"></div>
+              Preentrega · ${escaparHTML(plan.organizacion)}
+            </aside>
+            <div>
+              <div class="badge-solapa">Preentrega</div>
+              <h2>${escaparHTML(plan.titulo)}</h2>
+              <p class="meta"><strong>Autor/a:</strong> ${escaparHTML(plan.autor)}<br><strong>Correo:</strong> ${escaparHTML(plan.correo)}<br><strong>Organización:</strong> ${escaparHTML(plan.organizacion)}<br><strong>Sector:</strong> ${escaparHTML(plan.sector || "No especificado")}<br><strong>Palabras clave:</strong> ${escaparHTML(plan.palabrasClave || "No especificadas")}</p>
+              <h3>Área de intervención seleccionada</h3>
+              <p>${escaparHTML(plan.pre_area)}</p>
+              <h3>Problema, necesidad u oportunidad detectada</h3>
+              <p>${escaparHTML(plan.pre_problema)}</p>
+              <h3>Contexto general del caso</h3>
+              <p>${escaparHTML(plan.pre_contexto)}</p>
+              <h3>Primera línea posible de mejora</h3>
+              <p>${escaparHTML(plan.pre_mejora)}</p>
+              <h3>Bibliografía inicial</h3>
+              <p>${escaparHTML(plan.pre_bibliografia)}</p>
             </div>
           </div>
-        </div>
-      `, 4);
-    }
+        `, i + 4, "Preentregas · Negocios Digitales");
+      }
 
-    function paginaPlan(plan, i){
       return crearPagina(`
-        <div class="texto layout-editorial" id="plan-${i+1}">
+        <div class="texto layout-editorial" id="plan-final-${i+1}">
           <aside class="columna-lateral">
             <div class="linea"></div>
-            ${escaparHTML(plan.tecnologia || "Tecnología no especificada")}
+            ${escaparHTML(plan.final_tecnologia || "Tecnología no especificada")}
           </aside>
-
           <div>
+            <div class="badge-solapa">Entrega final</div>
             <h2>${escaparHTML(plan.titulo)}</h2>
-
-            <p class="meta">
-              <strong>Autor/a:</strong> ${escaparHTML(plan.autor)}<br>
-              <strong>Correo:</strong> ${escaparHTML(plan.correo)}<br>
-              <strong>Organización:</strong> ${escaparHTML(plan.organizacion)}<br>
-              <strong>Sector:</strong> ${escaparHTML(plan.sector || "No especificado")}<br>
-              <strong>Área seleccionada:</strong> ${escaparHTML(plan.area)}<br>
-              <strong>Palabras clave:</strong> ${escaparHTML(plan.palabrasClave || "No especificadas")}
-            </p>
-
-            <h3>Problema u oportunidad detectada</h3>
-            <p>${escaparHTML(plan.problema)}</p>
-
-            <h3>Tecnología habilitadora propuesta</h3>
-            <p>${escaparHTML(plan.tecnologia)}</p>
-
-            <h3>Descripción del plan de transformación digital</h3>
-            <p>${escaparHTML(plan.propuesta)}</p>
-
-            <h3>Justificación de la propuesta</h3>
-            <p>${escaparHTML(plan.justificacion)}</p>
-
+            <p class="meta"><strong>Autor/a:</strong> ${escaparHTML(plan.autor)}<br><strong>Correo:</strong> ${escaparHTML(plan.correo)}<br><strong>Organización:</strong> ${escaparHTML(plan.organizacion)}<br><strong>Sector:</strong> ${escaparHTML(plan.sector || "No especificado")}<br><strong>Palabras clave:</strong> ${escaparHTML(plan.palabrasClave || "No especificadas")}</p>
+            <h3>Síntesis del caso y del problema</h3>
+            <p>${escaparHTML(plan.final_sintesis)}</p>
+            <h3>Tecnología habilitadora seleccionada</h3>
+            <p>${escaparHTML(plan.final_tecnologia)}</p>
+            <h3>Plan de Transformación Digital</h3>
+            <p>${escaparHTML(plan.final_plan)}</p>
+            <h3>Justificación teórica de la propuesta</h3>
+            <p>${escaparHTML(plan.final_justificacion)}</p>
             <h3>Potencial de valor</h3>
-            <p>${escaparHTML(plan.valor)}</p>
-
+            <p>${escaparHTML(plan.final_valor)}</p>
             <h3>Requerimientos de inversión y gestión</h3>
-            <p>${escaparHTML(plan.requerimientos)}</p>
-
+            <p>${escaparHTML(plan.final_requerimientos)}</p>
             <h3>Conclusiones</h3>
-            <p>${escaparHTML(plan.conclusiones)}</p>
+            <p>${escaparHTML(plan.final_conclusiones)}</p>
+            <h3>Bibliografía final</h3>
+            <p>${escaparHTML(plan.final_bibliografia)}</p>
           </div>
         </div>
-      `, i + 4);
+      `, i + 4, "Entregas finales · Negocios Digitales");
     }
 
     function renderLibro(){
       const planes = obtenerPlanes();
       let html = "";
-
       html += paginaPortada();
       html += paginaIndice(planes);
       html += paginaIntroduccion();
       html += paginaMetodologia();
 
-      if(planes.length === 0){
-        html += paginaConvocatoria();
+      if(!planes.length){
+        html += crearPagina(`
+          <div class="texto layout-editorial">
+            <aside class="columna-lateral"><div class="linea"></div>Los trabajos aparecerán automáticamente cuando se carguen desde el formulario.</aside>
+            <div>
+              <h2>Convocatoria abierta</h2>
+              <p class="sin-contenido">Todavía no hay trabajos cargados en esta solapa del libro digital.</p>
+              <div class="bloque-datos"><strong>Sugerencia de escritura:</strong><br>Redactar en un estilo claro, académico y fundamentado, priorizando la coherencia entre el caso, el problema y la propuesta.</div>
+            </div>
+          </div>
+        `, 4, vistaActual === "pre" ? "Preentregas · Negocios Digitales" : "Entregas finales · Negocios Digitales");
       }else{
-        planes.forEach((plan, i) => {
-          html += paginaPlan(plan, i);
-        });
-      }
-
-      libro.innerHTML = html;
-    }else{
-        experiencias.forEach((exp, i) => {
-          html += paginaExperiencia(exp, i);
-        });
+        planes.forEach((plan, i) => { html += paginaTrabajo(plan, i); });
       }
 
       libro.innerHTML = html;
     }
 
+    document.querySelectorAll("[data-form-tab]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-form-tab");
+        document.querySelectorAll("[data-form-tab]").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll("[data-form-panel]").forEach(panel => {
+          panel.classList.toggle("active", panel.getAttribute("data-form-panel") === target);
+        });
+      });
+    });
+
+    document.querySelectorAll("[data-book-tab]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-book-tab");
+        vistaActual = target;
+        document.querySelectorAll("[data-book-tab]").forEach(b => b.classList.toggle("active", b === btn));
+        renderLibro();
+      });
+    });
+
     form.addEventListener("submit", function(e){
       e.preventDefault();
-
       const nueva = {
         autor: document.getElementById("autor").value.trim(),
         correo: document.getElementById("correo").value.trim(),
         titulo: document.getElementById("titulo").value.trim(),
         organizacion: document.getElementById("organizacion").value.trim(),
         sector: document.getElementById("sector").value.trim(),
-        area: document.getElementById("area").value.trim(),
-        problema: document.getElementById("problema").value.trim(),
-        tecnologia: document.getElementById("tecnologia").value.trim(),
-        propuesta: document.getElementById("propuesta").value.trim(),
-        justificacion: document.getElementById("justificacion").value.trim(),
-        valor: document.getElementById("valor").value.trim(),
-        requerimientos: document.getElementById("requerimientos").value.trim(),
-        conclusiones: document.getElementById("conclusiones").value.trim(),
-        palabrasClave: document.getElementById("palabrasClave").value.trim()
+        palabrasClave: document.getElementById("palabrasClave").value.trim(),
+        pre_area: document.getElementById("pre_area").value.trim(),
+        pre_problema: document.getElementById("pre_problema").value.trim(),
+        pre_contexto: document.getElementById("pre_contexto").value.trim(),
+        pre_mejora: document.getElementById("pre_mejora").value.trim(),
+        pre_bibliografia: document.getElementById("pre_bibliografia").value.trim(),
+        final_sintesis: document.getElementById("final_sintesis").value.trim(),
+        final_tecnologia: document.getElementById("final_tecnologia").value.trim(),
+        final_plan: document.getElementById("final_plan").value.trim(),
+        final_justificacion: document.getElementById("final_justificacion").value.trim(),
+        final_valor: document.getElementById("final_valor").value.trim(),
+        final_requerimientos: document.getElementById("final_requerimientos").value.trim(),
+        final_conclusiones: document.getElementById("final_conclusiones").value.trim(),
+        final_bibliografia: document.getElementById("final_bibliografia").value.trim()
       };
 
       const planes = obtenerPlanes();
       planes.push(nueva);
       guardarPlanes(planes);
       form.reset();
+      document.querySelector('[data-form-tab="pre"]').click();
       renderLibro();
-      alert("El plan fue incorporado al libro digital.");
+      alert("El trabajo fue incorporado al libro digital.");
     });
 
-    btnLimpiar.addEventListener("click", () => {
-      form.reset();
-    });
+    btnLimpiar.addEventListener("click", () => { form.reset(); });
 
     renderLibro();
   </script>
